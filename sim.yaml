@@ -1,0 +1,32 @@
+run:
+  seed: 42
+  mode: fixed-rate
+  ratePerSecond: 5000
+  durationSeconds: 5
+
+kafka:
+  bootstrapServers: "localhost:9092"
+  topic: "tickets.v1"
+
+schema:
+  file: ticket.schema.json
+
+fields:
+  id:
+    generator: string.uuid
+
+  title:
+    generator: string.static
+    static: "Sample ticket"
+
+  priority:
+    generator: string.enum
+    values: ["P1", "P2", "P3"]
+    weights: [5, 20, 75]
+
+  is_open:
+    generator: bool
+
+  created_at:
+    generator: timestamp.window
+    window: last_7_days

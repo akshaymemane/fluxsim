@@ -1,0 +1,14 @@
+module github.com/akshaymemane/fluxsim
+
+go 1.23
+
+toolchain go1.24.13
+
+require (
+	github.com/google/uuid v1.6.0 // indirect
+	github.com/klauspost/compress v1.15.9 // indirect
+	github.com/pierrec/lz4/v4 v4.1.15 // indirect
+	github.com/santhosh-tekuri/jsonschema/v5 v5.3.1 // indirect
+	github.com/segmentio/kafka-go v0.4.50 // indirect
+	gopkg.in/yaml.v3 v3.0.1 // indirect
+)
